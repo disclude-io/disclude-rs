@@ -81,7 +81,7 @@ disclude scan ./my-package --diff main --exit-code
 disclude scan ./my-package --llm
 
 # LLM scan with a specific provider and model
-disclude scan ./my-package --llm --llm-provider anthropic --llm-model claude-sonnet-5-5
+disclude scan ./my-package --llm --llm-provider anthropic --llm-model claude-sonnet-5-6
 ```
 
 
